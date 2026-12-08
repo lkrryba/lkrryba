@@ -1,6 +1,6 @@
 # Hello, Universe! I'm Leanne 🌞
 
-👩🏻‍💼 **What I do:** Operations Lead @ Scrimba • CV Reviews at lrybintsev.com • Edtech & SaaS • Coffee, books, and cats🪻
+👩🏻‍💼 **What I do:** Operations Lead @ Scrimba • Edtech & SaaS • Coffee, books, and cats🪻
 
 🌸 **What I care about:** Efficiency, fun, and delightful UX
 
@@ -11,7 +11,6 @@
 • [LinkedIn](https://www.linkedin.com/in/leannerybintsev/) 
 • [My Scrimba Profile](https://scrimba.com/@lkrryba) 
 • [Learn JavaScript (my fave course!)](https://scrimba.com/learn-javascript-c0v) 
-•[Kind, personalised CV Reviews for anyone](https://lrybintsev.com/cv-reviews)
 
 ---
 
