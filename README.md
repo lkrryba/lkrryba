@@ -1,6 +1,6 @@
 # Hello, Universe! I'm Leanne 🌞
 
-👩🏻‍💼 **What I do:** Operations Lead @ Scrimba • Edtech & SaaS • Coffee, books, and cats🪻
+👩🏻‍💼 **What I do:** Operations Lead @ Scrimba • Systems, Internal Tools, Finance & People Ops • Edtech & SaaS
 
 🌸 **What I care about:** Efficiency, fun, and delightful UX
 
@@ -20,28 +20,16 @@
 
 ---
 
-## Projects
-| | |
-|---|---|
-| <br>**[Christmas Argument Coach](https://scrimba.com/s0ihi4k9du/head)** 🎄<br><br>Navigate holiday family dinners with grace and wit! An interactive coach to help you survive (or start! 😈) festive debates.<br><br><sub>HTML • CSS • JavaScript</sub><br><br> | <br>**[Scrimbassador Ideas](https://github.com/lkrryba/scrimbassador-ideas)** 💡<br><br>A task list for Scrimbassadors to track content creation, portfolio building, and community engagement. Complete 10 tasks to earn a free month of Scrimba Pro!<br><br><sub>Markdown</sub><br><br> |
-| | |
+## 🤖 What I'm building
 
-## Scrimba Courses I've Completed
+I build AI agents that take on real operations work: launch prep, outreach research, reporting, docs maintenance and reviewing work against a quality bar. Each one has a single job and written instructions, and I keep improving those instructions as I review its output.
 
-[![Certificate](https://img.shields.io/badge/Learn%20HTML%20and%20CSS-E34F26)](https://scrimba.com/learn-html-and-css-c0p)
-[![Certificate](https://img.shields.io/badge/Learn%20JavaScript-F7DF1E)](https://scrimba.com/learn-javascript-c0v)
-[![Certificate](https://img.shields.io/badge/Learn%20UI%20Design-8B5CF6)](https://scrimba.com/learn-ui-design-c024)
-[![Certificate](https://img.shields.io/badge/Command%20Line%20Basics-4EAA25)](https://scrimba.com/command-line-basics-c08b87ogl0)
-[![Certificate](https://img.shields.io/badge/Weekly%20Web%20Dev%20Challenge-FF6B6B)](https://scrimba.com/the-weekly-web-dev-challenge-c017)
-[![Certificate](https://img.shields.io/badge/Learn%20SQL-4479A1)](https://scrimba.com/learn-sql-c0aviq0aha)
+A few principles I build by:
+- **Agents prepare, people approve.** Agents draft, open PRs and get work ready, but nothing goes out without a human review.
+- **Fix the instructions, not just the output.** When an agent gets something wrong, I change how it works so the mistake doesn't come back.
+- **Clear lanes.** Where two agents' work overlaps, they follow rules so work isn't duplicated.
 
----
-
-### 💬 Let's Connect!
-
-Feel free to reach out if you want to chat about the Scrimbassador program, operations, community building, or just swap cat stories! 🐈
-
-![Profile Views](https://komarev.com/ghpvc/?username=lkrryba&color=blueviolet)
+I also ship product code with AI, reviewed by another developer: features, fixes and AI-generated content that people use every day.
 
 ---
 
