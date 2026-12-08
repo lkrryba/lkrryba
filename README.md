@@ -6,18 +6,6 @@
 
 🐈‍⬛ **Fun fact:** I have four cats with very distinct personalities: Pumpkin (regal Godfather), Kitty (cheeky elf), Noodle (intrepid joker), and Fluffy (loves meditating) 
 
-
-### Connect with me
-• [LinkedIn](https://www.linkedin.com/in/leannerybintsev/) 
-• [My Scrimba Profile](https://scrimba.com/@lkrryba) 
-• [Learn JavaScript (my fave course!)](https://scrimba.com/learn-javascript-c0v) 
-
----
-
-## 📊 GitHub Stats
-
-[![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=lkrryba&theme=dark)](https://git.io/streak-stats)
-
 ---
 
 ## 🤖 What I'm building
@@ -30,6 +18,12 @@ A few principles I build by:
 - **Clear lanes.** Where two agents' work overlaps, they follow rules so work isn't duplicated.
 
 I also ship product code with AI, reviewed by another developer: features, fixes and AI-generated content that people use every day.
+
+---
+
+### Connect with me
+• [LinkedIn](https://www.linkedin.com/in/leannerybintsev/) 
+• [My Scrimba Profile](https://scrimba.com/@lkrryba) 
 
 ---
 
