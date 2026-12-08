@@ -13,9 +13,6 @@
 • [Learn JavaScript (my fave course!)](https://scrimba.com/learn-javascript-c0v) 
 •[Kind, personalised CV Reviews for anyone](https://lrybintsev.com/cv-reviews)
 
-
-[![20% Discount off Scrimba](https://i.ibb.co/HD3x73NB/scrimbassadors-cta.png)](https://scrimba.com/scrimbassadors)
-
 ---
 
 ## 📊 GitHub Stats
