@@ -48,8 +48,7 @@ Feel free to reach out if you want to chat about the Scrimbassador program, oper
 ### 📚 Book Corner
 
 **Currently Reading:**
-- 🌴 **A Killer in Paradise** by Tom Hindle ~ Six old university friends reunite at a luxury Costa Rican rainforest hotel launch, but old secrets resurface when a body is discovered
-- 🎯 **Take Control of Your Life** (🎧) by Mel Robbins ~ Six coaching sessions tackling fear, self-doubt and the stories holding you back from the life you want.
+- 💅 **Favorita** by Michelle Steinbeck ~ After learning her estranged mother Magdalena was murdered, Fila retraces her mother's chaotic life in this hallucinatory road trip and feminist revenge rampage.
 
 
 View my [Reading Journal](https://github.com/lkrryba/reading-journal)
